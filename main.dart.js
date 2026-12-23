@@ -36190,7 +36190,7 @@ case 2:s=3
 return A.e(A.aag(),$async$nz)
 case 3:s=4
 return A.e(A.OU().jN(new A.bpE()),$async$nz)
-case 4:A.bUI("583b761, built 2026-12-22",v.G.window.navigator.userAgent,new A.bpF())
+case 4:A.bUI("555d50d, built 2026-12-22",v.G.window.navigator.userAgent,new A.bpF())
 A.bzp(new A.bpG())
 s=5
 return A.e(A.aTh(),$async$nz)
@@ -37660,23 +37660,21 @@ _.a=a
 _.b=b
 _.c=c
 _.$ti=d},
-c4m(a,b){var s,r,q,p,o,n,m,l,k=null,j=t.fP,i=A.a([],j),h=A.a([],j)
-j=b==null
-s=j?k:b.b
+c4m(a,b){var s,r,q,p,o,n,m=null,l=t.fP,k=A.a([],l),j=A.a([],l)
+l=b==null
+s=l?m:b.b
 if(s==null)s=B.a1t
 r=s.length
 q=0
-for(;q<s.length;s.length===r||(0,A.c)(s),++q){p=s[q];(p.a==="atp"?i:h).push(p)}s=a.gagC()
-r=j?k:b.gaUC()
+for(;q<s.length;s.length===r||(0,A.c)(s),++q){p=s[q];(p.a==="atp"?k:j).push(p)}s=a.gagC()
+r=l?m:b.gaUC()
 if(r==null)r=B.a4v
-o=j?k:b.gai7()
+o=l?m:b.gai7()
 if(o==null)o=B.Jk
-n=j?k:b.gaNY()
-if(n==null)n=B.mK
-m=a.Qu("place_words")
-l=j?k:b.Qu("chain_words")
-j=j?k:b.Qu("trusted_chains")
-return A.c4n(n,i,l,o,r,a.b,h,m,s,j)},
+l=l?m:b.gaNY()
+if(l==null)l=B.mK
+n=a.Qu("place_words")
+return A.c4n(l,k,a.Qu("chain_words"),o,r,a.b,j,n,s,a.Qu("trusted_chains"))},
 c7e(a7,a8,a9,b0){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2="combined",a3=t.B,a4=A.a([],a3),a5=A.a([],a3),a6=A.a([],a3)
 for(a3=a7.length,s=t.s,r=t.N,q=t.WP,p=0;p<a7.length;a7.length===a3||(0,A.c)(a7),++p){o=a7[p]
 n=A.a([],q)
@@ -39476,7 +39474,7 @@ _.d=d},
 bWk(){var s=A.c7B("leadline_run"),r=Date.now()
 $.bvR=A.bWn(s,v.G.window.navigator.userAgent,new A.ai(r,0,!1))
 r=$.ux()
-r.c="583b761, built 2026-12-22"
+r.c="555d50d, built 2026-12-22"
 r.d=new A.aHr()
 r.a=new A.aHs()
 r.rE(0,"Opened")
@@ -47950,7 +47948,7 @@ return A.e(A.Zb(),$async$BM)
 case 5:o=c
 p.bn("Tour started")
 p.bn("Trip type: "+A.kw(h.f,h.r))
-p.bn("App version: 583b761, built 2026-12-22")
+p.bn("App version: 555d50d, built 2026-12-22")
 if(!l)p.bn("Following route: "+a.b)
 n=v.G
 p.bn(n.window.matchMedia("(display-mode: standalone)").matches?"Running from home screen":"Running in browser tab")
@@ -48025,7 +48023,7 @@ else e.push(new A.oM(!0,m,o))
 f=o.bH(m)
 b.a=f
 b.bn("App was closed by iPhone or reloaded; "+A.fp(f)+" not recorded, counted as a pause")}else b.bn("App was closed by iPhone or reloaded; tour still paused")
-b.bn("App version: 583b761, built 2026-12-22")
+b.bn("App version: 555d50d, built 2026-12-22")
 b.a_n()
 q=b
 s=1
@@ -131876,7 +131874,7 @@ $1(a){if(!a)A.bUH()},
 $S:5}
 A.bpH.prototype={
 $3(a,b,c){var s=Date.now()
-A.a8n(A.bUe(a,new A.ai(s,0,!1),"583b761, built 2026-12-22",c,b)).jN(new A.bpA())
+A.a8n(A.bUe(a,new A.ai(s,0,!1),"555d50d, built 2026-12-22",c,b)).jN(new A.bpA())
 return null},
 $S:831}
 A.bpA.prototype={
@@ -146495,7 +146493,7 @@ c=""+c.c.e+" noted"}m.push(A.jo(!1,B.F,i,i,!0,i,i,i,!0,i,i,i,i,i,j.gaEv(),!1,i,i
 m.push(B.aos)
 m.push(new A.d1(B.cn,i,i,new A.pG(22,A.E(a2).ax.b,!1,i),i))
 m.push(B.T)
-m.push(A.F("Version 583b761, built 2026-12-22",i,i,i,i,i,i,i,i,i))
+m.push(A.F("Version 555d50d, built 2026-12-22",i,i,i,i,i,i,i,i,i))
 m.push(A.F("Everything stays on this phone. Backup (top of the home screen) saves it all to one file.",i,i,i,i,i,A.E(a2).ok.Q,i,i,i))
 m.push(B.T)
 m.push(A.F("Elevation from Mapterhorn and the surveys it draws on (mapterhorn.com/attribution). Bridge heights from USGS laser scans. Roads, trails, bridge lines, bike lanes and Places \xa9 OpenStreetMap contributors, by OpenFreeMap. The Delaware region pack: addresses from the US DOT National Address Database and Delaware FirstMap; Places and roads \xa9 OpenStreetMap contributors; Places also from the Overture Maps Foundation (overturemaps.org: Meta, Microsoft, Foursquare and others), the chains' own store lists by All The Places (alltheplaces.xyz) and Delaware FirstMap; speed limits from DelDOT; Parks from Delaware FirstMap (DNREC) and the USGS Protected Areas Database of the United States (PAD-US 4.1).",i,i,i,i,i,A.E(a2).ok.Q,i,i,i))
