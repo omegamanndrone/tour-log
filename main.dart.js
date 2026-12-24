@@ -35077,10 +35077,10 @@ m=A.C(A.a([n.a,n.b,n.c,n.d,n.e],q),p)
 m.push(n.f)
 j.push(m)}k=A.a([],k)
 for(s=a.b,r=s.length,o=0;o<s.length;s.length===r||(0,A.c)(s),++o){l=s[o]
-k.push(A.a([l.a,l.b.b,l.c,l.d,l.e,l.f],q))}return B.b4.cg(B.t.cH(A.ad(["format",2,"key",b,"ms",a.c,"renamed",j,"fills",k],t.N,p),null))},
+k.push(A.a([l.a,l.b.b,l.c,l.d,l.e,l.f],q))}return B.b4.cg(B.t.cH(A.ad(["format",3,"key",b,"ms",a.c,"renamed",j,"fills",k],t.N,p),null))},
 c7L(a,b){var s,r,q,p,o,n,m,l,k,j,i
 try{s=t.f.a(B.t.cT(0,B.au.h1(0,a),null))
-if(!J.h(J.a3(s,"format"),2)||!J.h(J.a3(s,"key"),b))return null
+if(!J.h(J.a3(s,"format"),3)||!J.h(J.a3(s,"key"),b))return null
 r=A.a([],t.py)
 for(n=t.j,m=J.hn(n.a(J.a3(s,"renamed")),n),l=m.$ti,m=new A.au(m,m.gq(0),l.i("au<af.E>")),k=t.N,l=l.i("af.E");m.m();){j=m.d
 q=j==null?l.a(j):j
@@ -35233,20 +35233,23 @@ c6+=A.bke(b0,a2.a,e6)}e4=c5>0&&c6>=0.9*c5?B.xP:B.me}else e4=B.me
 c9.push(new A.lN(a8,e4,e1,b1,d4,a5.y*d4/b1))
 continue}e7=null
 if(!A.bIP(d9)&&a5.c!=="closed"){e8=1+B.c.cs(1000/d0)
-for(a2=r.length,a3=a5.c==="nonprofit",h=0;h<r.length;r.length===a2||(0,A.c)(r),++h){d=r[h]
-a4=k.h(0,d).w
-a4===$&&A.b()
-if(b.h(0,d)!=="closed"){a4=a4.a
-a4=a4[2]>a1[1]+e8||a4[1]<a1[2]-e8||a4[3]>a1[0]+e8||a4[0]<a1[3]-e8}else a4=!0
-if(a4)continue
-if(b.h(0,d)==="nonprofit"!==a3)continue
+for(a2=r.length,a3=a5.c,a4=a3==="nonprofit",b3=a3==="natpark",a3=a3!=="federal",h=0;h<r.length;r.length===a2||(0,A.c)(r),++h){d=r[h]
+b4=k.h(0,d).w
+b4===$&&A.b()
+if(b.h(0,d)!=="closed"){b4=b4.a
+b4=b4[2]>a1[1]+e8||b4[1]<a1[2]-e8||b4[3]>a1[0]+e8||b4[0]<a1[3]-e8}else b4=!0
+if(b4)continue
+if(b.h(0,d)==="nonprofit"!==a4)continue
+b4=b.h(0,d)
+b4=b4==="federal"||b4==="natpark"
+if(b4!==(!a3||b3))continue
 if(!a.h(0,d).ao(0,new A.bnt(d9)))continue
-a4=k.h(0,d)
-a4.toString
-e9=A.c1o(b0,a4,d0,1.1132)
-if(e9<=1e6)a4=e7==null||e9<e7.a
-else a4=!1
-if(a4)e7=new A.m(e9,d)}}a1=e7==null
+b4=k.h(0,d)
+b4.toString
+e9=A.c1o(b0,b4,d0,1.1132)
+if(e9<=1e6)b4=e7==null||e9<e7.a
+else b4=!1
+if(b4)e7=new A.m(e9,d)}}a1=e7==null
 a2=!a1?B.mf:B.mg
 a1=a1?null:e7.b
 if(a1==null)a1=0
@@ -36191,7 +36194,7 @@ case 2:s=3
 return A.e(A.aag(),$async$nA)
 case 3:s=4
 return A.e(A.OU().jO(new A.bpH()),$async$nA)
-case 4:A.bUM("fb0bf22, built 2026-12-23",v.G.window.navigator.userAgent,new A.bpI())
+case 4:A.bUM("4f56567, built 2026-12-23",v.G.window.navigator.userAgent,new A.bpI())
 A.bzs(new A.bpJ())
 s=5
 return A.e(A.aTh(),$async$nA)
@@ -39504,7 +39507,7 @@ _.d=d},
 bWo(){var s=A.c7G("leadline_run"),r=Date.now()
 $.bvU=A.bWr(s,v.G.window.navigator.userAgent,new A.ai(r,0,!1))
 r=$.ux()
-r.c="fb0bf22, built 2026-12-23"
+r.c="4f56567, built 2026-12-23"
 r.d=new A.aHr()
 r.a=new A.aHs()
 r.rE(0,"Opened")
@@ -47978,7 +47981,7 @@ return A.e(A.Zb(),$async$BM)
 case 5:o=c
 p.bn("Tour started")
 p.bn("Trip type: "+A.kw(h.f,h.r))
-p.bn("App version: fb0bf22, built 2026-12-23")
+p.bn("App version: 4f56567, built 2026-12-23")
 if(!l)p.bn("Following route: "+a.b)
 n=v.G
 p.bn(n.window.matchMedia("(display-mode: standalone)").matches?"Running from home screen":"Running in browser tab")
@@ -48053,7 +48056,7 @@ else e.push(new A.oM(!0,m,o))
 f=o.bH(m)
 b.a=f
 b.bn("App was closed by iPhone or reloaded; "+A.fp(f)+" not recorded, counted as a pause")}else b.bn("App was closed by iPhone or reloaded; tour still paused")
-b.bn("App version: fb0bf22, built 2026-12-23")
+b.bn("App version: 4f56567, built 2026-12-23")
 b.a_n()
 q=b
 s=1
@@ -130281,7 +130284,7 @@ for(d=s.length,o=0;o<s.length;s.length===d||(0,A.c)(s),++o)for(a4=s[o].c,a7=a4.l
 a9=A.C(h,h.$ti.c)
 B.b.aT(a9,new A.az9())
 h=A.nv(a6,1)
-d=B.b.ab(a9,d0)
+d=a9.length===0?"":" \xb7 "+B.b.ab(a9,d0)
 a4=A.a([],t.RB)
 for(a7=s.length,o=0;o<s.length;s.length===a7||(0,A.c)(s),++o){b0=s[o]
 b1=b0.a
@@ -130292,7 +130295,7 @@ if(b3.length!==0)b2.push(B.b.ab(b3,d0))
 b3=b0.d
 if(b3.length!==0)b2.push(B.b.ab(b3,d0))
 b2=B.b.ab(b2,c9)
-a4.push(new A.e1(b1,b2,c8,c8,c8,b0.e.length===0?c8:b0))}a.push(new A.i7("trails",c8,"Trails \xb7 "+a5+" \xb7 "+h+" mi \xb7 "+d,B.cb,"",a4,!0))}for(h=d1.ay,d=h.length,a4=t.RB,o=0;o<h.length;h.length===d||(0,A.c)(h),++o){b4=h[o]
+a4.push(new A.e1(b1,b2,c8,c8,c8,b0.e.length===0?c8:b0))}a.push(new A.i7("trails",c8,"Trails \xb7 "+a5+" \xb7 "+h+" mi"+d,B.cb,"",a4,!0))}for(h=d1.ay,d=h.length,a4=t.RB,o=0;o<h.length;h.length===d||(0,A.c)(h),++o){b4=h[o]
 a7=b4.a
 b5=a7==="Hunting Trail"
 b1=b4.b
@@ -131911,7 +131914,7 @@ $1(a){if(!a)A.bUL()},
 $S:5}
 A.bpK.prototype={
 $3(a,b,c){var s=Date.now()
-A.a8n(A.bUi(a,new A.ai(s,0,!1),"fb0bf22, built 2026-12-23",c,b)).jO(new A.bpD())
+A.a8n(A.bUi(a,new A.ai(s,0,!1),"4f56567, built 2026-12-23",c,b)).jO(new A.bpD())
 return null},
 $S:831}
 A.bpD.prototype={
@@ -146574,7 +146577,7 @@ c=""+c.c.e+" noted"}m.push(A.jo(!1,B.F,i,i,!0,i,i,i,!0,i,i,i,i,i,j.gaEv(),!1,i,i
 m.push(B.aot)
 m.push(new A.d1(B.cn,i,i,new A.pG(22,A.E(a2).ax.b,!1,i),i))
 m.push(B.T)
-m.push(A.F("Version fb0bf22, built 2026-12-23",i,i,i,i,i,i,i,i,i))
+m.push(A.F("Version 4f56567, built 2026-12-23",i,i,i,i,i,i,i,i,i))
 m.push(A.F("Everything stays on this phone. Backup (top of the home screen) saves it all to one file.",i,i,i,i,i,A.E(a2).ok.Q,i,i,i))
 m.push(B.T)
 m.push(A.F("Elevation from Mapterhorn and the surveys it draws on (mapterhorn.com/attribution). Bridge heights from USGS laser scans. Roads, trails, bridge lines, bike lanes and Places \xa9 OpenStreetMap contributors, by OpenFreeMap. The Delaware region pack: addresses from the US DOT National Address Database and Delaware FirstMap; Places and roads \xa9 OpenStreetMap contributors; Places also from the Overture Maps Foundation (overturemaps.org: Meta, Microsoft, Foursquare and others), the chains' own store lists by All The Places (alltheplaces.xyz) and Delaware FirstMap; speed limits from DelDOT; Parks from Delaware FirstMap (DNREC) and the USGS Protected Areas Database of the United States (PAD-US 4.1).",i,i,i,i,i,A.E(a2).ok.Q,i,i,i))
