@@ -36524,7 +36524,7 @@ case 2:s=3
 return A.e(A.aaI(),$async$lw)
 case 3:s=4
 return A.e(A.Pc().jR(new A.brf()),$async$lw)
-case 4:A.bWz("7cab95f, built 2026-12-26",v.G.window.navigator.userAgent,new A.brg())
+case 4:A.bWz("92f6458, built 2026-12-26",v.G.window.navigator.userAgent,new A.brg())
 A.bB3(new A.brh())
 s=5
 return A.e(A.aUc(),$async$lw)
@@ -40601,7 +40601,7 @@ _.d=d},
 bYg(){var s=A.c9T("leadline_run"),r=Date.now()
 $.bxr=A.bYj(s,v.G.window.navigator.userAgent,new A.ad(r,0,!1))
 r=$.uL()
-r.c="7cab95f, built 2026-12-26"
+r.c="92f6458, built 2026-12-26"
 r.d=new A.aIj()
 r.a=new A.aIk()
 r.rL(0,"Opened")
@@ -49306,7 +49306,7 @@ return A.e(A.Zy(),$async$C0)
 case 5:o=c
 p.bl("Tour started")
 p.bl("Trip type: "+A.kC(h.f,h.r))
-p.bl("App version: 7cab95f, built 2026-12-26")
+p.bl("App version: 92f6458, built 2026-12-26")
 if(!l)p.bl("Following route: "+a.b)
 n=v.G
 p.bl(n.window.matchMedia("(display-mode: standalone)").matches?"Running from home screen":"Running in browser tab")
@@ -49381,7 +49381,7 @@ else e.push(new A.oS(!0,m,o))
 f=o.bG(m)
 b.a=f
 b.bl("App was closed by iPhone or reloaded; "+A.fv(f)+" not recorded, counted as a pause")}else b.bl("App was closed by iPhone or reloaded; tour still paused")
-b.bl("App version: 7cab95f, built 2026-12-26")
+b.bl("App version: 92f6458, built 2026-12-26")
 b.a_u()
 q=b
 s=1
@@ -133374,7 +133374,7 @@ $1(a){if(!a)A.bWy()},
 $S:5}
 A.bri.prototype={
 $3(a,b,c){var s=Date.now()
-A.a8O(A.bW3(a,new A.ad(s,0,!1),"7cab95f, built 2026-12-26",c,b)).jR(new A.brb())
+A.a8O(A.bW3(a,new A.ad(s,0,!1),"92f6458, built 2026-12-26",c,b)).jR(new A.brb())
 return null},
 $S:843}
 A.brb.prototype={
@@ -148214,7 +148214,7 @@ c=""+c.c.e+" noted"}m.push(A.jt(!1,B.F,i,i,!0,i,i,i,!0,i,i,i,i,i,j.gaEC(),!1,i,i
 m.push(B.aoP)
 m.push(new A.d4(B.cn,i,i,new A.pL(22,A.E(a2).ax.b,!1,i),i))
 m.push(B.S)
-m.push(A.F("Version 7cab95f, built 2026-12-26",i,i,i,i,i,i,i,i,i))
+m.push(A.F("Version 92f6458, built 2026-12-26",i,i,i,i,i,i,i,i,i))
 m.push(A.F("Everything stays on this phone. Backup (top of the home screen) saves it all to one file.",i,i,i,i,i,A.E(a2).ok.Q,i,i,i))
 m.push(B.S)
 for(c=A.a(["Elevation from Mapterhorn and the surveys it draws on (mapterhorn.com/attribution). Bridge heights from USGS laser scans. Roads, trails, bridge lines, bike lanes and Places \xa9 OpenStreetMap contributors, by OpenFreeMap.","The region packs: Places, roads and golf courses \xa9 OpenStreetMap contributors; Places also from the Overture Maps Foundation (overturemaps.org: Meta, Microsoft, Foursquare and others) and the chains' own store lists by All The Places (alltheplaces.xyz); addresses from the US DOT National Address Database; Parks from the USGS Protected Areas Database of the United States (PAD-US 4.1); town names from the U.S. Census Bureau."],t.s),B.b.A(c,B.Eh.ge2(B.Eh)),c=A.cf(c,0,t.N),a1=J.O(c.a),s=c.b,c=new A.aG(a1,s,A.q(c).i("aG<1>"));c.m();){r=c.c
@@ -163057,7 +163057,7 @@ B.IY=new A.tE(!1)
 B.IZ=new A.tE(!0)
 B.a4R=new A.bZ(B.a6h,[B.pa,B.pd,B.pb,B.jr,B.js,B.pc,B.hx,B.hy,B.hy,B.hx,B.hB,B.hC,B.lQ,B.lR,B.jD,B.jE,B.lU,B.lV,B.fr,B.fs,B.wV,B.wW,B.wR,B.wS,B.fr,B.fs,B.hz,B.hA,B.wH,B.wI,B.pX,B.pY,B.v_,B.IY,B.IZ,B.rM,B.nh,B.lW,B.lX,B.uN,B.uS,B.uU],A.al("bZ<j,bW>"))
 B.a6c={de:0,"eastern-shore":1}
-B.Eh=new A.bZ(B.a6c,["The Delaware region pack also: addresses, Places, golf courses and Parks from Delaware FirstMap (Parks from DNREC and others); speed limits from DelDOT.","The Eastern Shore MD & VA region pack also: Parks from Maryland DNR and the counties and towns, by way of MD iMAP and their own maps and plans, and from Virginia's VGIN, Accomack and Northampton counties (Northampton's by way of Old Dominion University) and Virginia DCR's Local Park Inventory; boat ramps, launches and fishing spots from Maryland DNR and Accomack and Northampton counties; public parking, and what's in the parks and refuges, from Maryland DNR, the US Fish and Wildlife Service and Virginia's wildlife agency (WMAs, WMA Features, Birding and Wildlife Trail. 2026-12-23. Virginia Department of Wildlife Resources.); historical markers from the Maryland Department of Transportation and the Virginia Department of Historic Resources; historic sites from the Maryland Historical Trust; newer addresses from Virginia's VGIN; golf course names from Maryland Sports, by way of MD iMAP."],t.li)
+B.Eh=new A.bZ(B.a6c,["The Delaware region pack also: addresses, Places, golf courses and Parks from Delaware FirstMap (Parks from DNREC and others); speed limits from DelDOT.","The Eastern Shore MD & VA region pack also: Parks from Maryland DNR and the counties and towns, by way of MD iMAP and their own maps and plans, and from Virginia's VGIN, Accomack and Northampton counties (Northampton's by way of Old Dominion University) and Virginia DCR's Local Park Inventory; boat ramps, launches and fishing spots from Maryland DNR and Accomack County, and compiled by Leadline from Northampton County's public pages; public parking, and what's in the parks and refuges, from Maryland DNR, the US Fish and Wildlife Service and Virginia's wildlife agency (WMAs, WMA Features, Birding and Wildlife Trail. 2026-12-23. Virginia Department of Wildlife Resources.); historical markers from the Maryland Department of Transportation and the Virginia Department of Historic Resources; historic sites from the Maryland Historical Trust; newer addresses from Virginia's VGIN; golf course names from Maryland Sports, by way of MD iMAP."],t.li)
 B.a60={BU:0,DD:1,FX:2,TP:3,YD:4,ZR:5}
 B.eo=new A.bZ(B.a60,["MM","DE","FR","TL","YE","CD"],t.li)
 B.a7p=new A.W(458752)
